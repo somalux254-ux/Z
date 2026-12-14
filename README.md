@@ -1,0 +1,28 @@
+# z
+
+Personal folder archive.
+
+- [z/Advances in intelligent data analysis_.pdf](z/Advances%20in%20intelligent%20data%20analysis_.pdf)
+- [z/Automated deduction CADE 28.pdf](z/Automated%20deduction%20CADE%2028.pdf)
+- [z/Computer aided verification part 1_.pdf](z/Computer%20aided%20verification%20part%201_.pdf)
+- [z/Computer aided verification part 1_(1).pdf](z/Computer%20aided%20verification%20part%201_(1).pdf)
+- [z/Computer aided verification part 1_(2).pdf](z/Computer%20aided%20verification%20part%201_(2).pdf)
+- [z/Computer aided verification_.pdf](z/Computer%20aided%20verification_.pdf)
+- [z/Cyber physical systems of systems_.pdf](z/Cyber%20physical%20systems%20of%20systems_.pdf)
+- [z/Cyberparks the influence between people places and technology_.pdf](z/Cyberparks%20the%20influence%20between%20people%20places%20and%20technology_.pdf)
+- [z/Enhanced living environments.pdf](z/Enhanced%20living%20environments.pdf)
+- [z/Fundamental approaches to software engineering_.pdf](z/Fundamental%20approaches%20to%20software%20engineering_.pdf)
+- [z/Fundamental approaches to software engineering_(1).pdf](z/Fundamental%20approaches%20to%20software%20engineering_(1).pdf)
+- [z/High Performance modelling and specification for big data applications_.pdf](z/High%20Performance%20modelling%20and%20specification%20for%20big%20data%20applications_.pdf)
+- [z/Medical imaging systems_.pdf](z/Medical%20imaging%20systems_.pdf)
+- [z/Office 356 migrating and managing your business in the cloud_.pdf](z/Office%20356%20migrating%20and%20managing%20your%20business%20in%20the%20cloud_.pdf)
+- [z/Programming languages and systems_.pdf](z/Programming%20languages%20and%20systems_.pdf)
+- [z/Projection based clustering through self organisation and swarm intelligence_.pdf](z/Projection%20based%20clustering%20through%20self%20organisation%20and%20swarm%20intelligence_.pdf)
+- [z/Python 101.pdf](z/Python%20101.pdf)
+- [z/Python Anti-Patterns.pdf](z/Python%20Anti-Patterns.pdf)
+- [z/Ray tracing gems_.pdf](z/Ray%20tracing%20gems_.pdf)
+- [z/Subject oriented business process management_.pdf](z/Subject%20oriented%20business%20process%20management_.pdf)
+- [z/Supercomputing frontiers_.pdf](z/Supercomputing%20frontiers_.pdf)
+- [z/The future internet_.pdf](z/The%20future%20internet_.pdf)
+- [z/The impact of digital technologies on public health  in developing countries_.pdf](z/The%20impact%20of%20digital%20technologies%20on%20public%20health%20%20in%20developing%20countries_.pdf)
+- [z/Towards interoperable research infrastructure for environmental and earth sciences_.pdf](z/Towards%20interoperable%20research%20infrastructure%20for%20environmental%20and%20earth%20sciences_.pdf)
